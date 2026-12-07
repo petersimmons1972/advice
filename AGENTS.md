@@ -1,3 +1,11 @@
+---
+project: advice
+purpose: Curated, source-cited security guidance knowledge base referenced by clearwatch and infrastructure.
+stack: [markdown]
+status: reference
+related: [clearwatch, infrastructure]
+---
+
 # Advice Project Instructions
 
 ## Overview
